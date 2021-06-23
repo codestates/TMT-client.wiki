@@ -34,12 +34,12 @@
 - MongoDB (데이터베이스)
 - API
   - provinceSearch  :  Elastic Search (엘라스틱 서치)를 이용하여 장소를 검색할 수 있는 기능 제공
-  - OAuth  // 소셜로그인 + 회원가입
-  -  signIn       // 로그인
-  -  signUp       // 회원가입
-  -  signOut       // 로그아웃
-  -  userInfo         // 회원정보조회
-  -  userInfo        // 비밀번호 수정
+  - OAuth  
+  -  signIn  
+  -  signUp 
+  -  signOut   
+  -  userInfo  :  회원정보조회 요청 시, 데이터베이스에 저장된 해당 유저의 정보를 보내줌
+  -  userInfo  :  비밀번호 수정 요청 시, 데이터베이스에 저장된 해당 유저의 비밀번호를 수정  
 </details>  <br/> 
 
 <details>

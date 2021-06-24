@@ -3,7 +3,7 @@
 <details>
 <summary>김지은</summary>  
 <br/> 
-
+Position : Front-End, 팀장
 - 메인페이지
   - 지역검색
   - 테마선택

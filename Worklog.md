@@ -2,8 +2,9 @@
 
 <details>
 <summary>김지은</summary>  
-<br/> 
-Position : Front-End, 팀장
+<br/>
+ 
+- Position : Front-End, 팀장
 - 메인페이지
   - 지역검색
   - 테마선택
@@ -17,6 +18,7 @@ Position : Front-End, 팀장
 <summary>나원빈</summary>  
 <br/> 
 
+- Position : Front-End
 - 랜딩페이지
   - 로고, 멘트
   - 스크롤 애니메이션, 서비스 소개
@@ -30,6 +32,7 @@ Position : Front-End, 팀장
 <summary>이유림</summary>  
 <br/> 
 
+- Position : Back-End
 - Deployment (배포)
 - MongoDB (데이터베이스)
 - API
@@ -46,6 +49,7 @@ Position : Front-End, 팀장
 <summary>이상렬</summary>  
 <br/> 
 
+- Position : Back-End
 - MongoDB (데이터베이스)
 - API
   - recommend  :  추천알고리즘을 적용하여 유저가 선택한 지역 다음으로 많이 선택된 지역을 추천해줌

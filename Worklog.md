@@ -1,4 +1,4 @@
-## TMT Worklog
+## 🐰 SumSumOksu’s 💙
 
 <details>
 <summary>김지은</summary>  

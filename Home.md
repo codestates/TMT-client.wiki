@@ -1,5 +1,5 @@
 ##  Tailor Made Trip
-<img src="https://user-images.githubusercontent.com/76897473/125727120-a35108ae-4f1b-4c6e-a114-8f9605d2797d.png" width="750" height="650">
+<img src="https://user-images.githubusercontent.com/76897473/125727120-a35108ae-4f1b-4c6e-a114-8f9605d2797d.png" width="350" height="250">
 주말여행, 당일치기, 휴가에 적합한 여행지를 추천해드립니다
 
 테마가 있는 여행, 나만 몰랐던 여행지

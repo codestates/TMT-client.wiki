@@ -46,7 +46,7 @@
 - Deployment (배포)
 - MongoDB (데이터베이스)
 - API
-  - provinceSearch  :  Elastic Search (엘라스틱 서치)를 이용하여 장소를 검색할 수 있는 기능 제공
+  - placeSearch  :  Elastic Search (엘라스틱 서치)를 이용하여 장소를 검색할 수 있는 기능 제공
   - OAuth  
   -  signIn  
   -  signUp 

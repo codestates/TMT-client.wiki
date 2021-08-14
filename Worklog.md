@@ -18,15 +18,19 @@
 <summary>나원빈</summary>  
 <br/> 
 
-- <img src="https://img.shields.io/badge/-Front--End-blue"/>
+- <img src="https://img.shields.io/badge/-Front--End-blue"/> <img src='https://img.shields.io/badge/-Back--End-9cf/'>
 - 랜딩페이지
   - 로고, 멘트
   - 스크롤 애니메이션, 서비스 소개
   - 스크롤 애니메이션, 각 페이지 소개
-- 로그인/회원가입(모달)
-  - 구글 로그인, 비회원 로그인
+- 로그인/회원가입
+  - 구글, 카카오 로그인, 비회원 로그인
+  - 이메일, 비밀번호 찾기
   - 유효성 검사
 - 메인페이지
+  - 지역검색
+  - 테마선택
+  - 날짜선택
   - 달력
   - 좋아요 기능, 모달
   - 여행 일정 드로그 앤 드랍

@@ -1,8 +1,7 @@
 ## 🐰 SumSumOksu’s 💙
 
-<details>
-<summary>김지은</summary>  
-<br/>
+
+### 김지은  
  
 - <img src="https://img.shields.io/badge/-Front--End-blue"/> 팀장
 - 메인페이지
@@ -12,13 +11,11 @@
   - 해당하는 여행지목록랜더
   - 카카오 지도(
 - 마이페이지
-</details>  <br/> 
 
-<details>
-<summary>나원빈</summary>  
-<br/> 
+### 나원빈  
 
 - <img src="https://img.shields.io/badge/-Front--End-blue"/> <img src='https://img.shields.io/badge/-Back--End-9cf/'>
+- Deployment (배포)
 - 랜딩페이지
   - 로고, 멘트
   - 스크롤 애니메이션, 서비스 소개
@@ -41,12 +38,12 @@
   - 유저 비밀번호 수정
   - 달력
   - 카카오 지도 마커
-</details>  <br/> 
+- API 
+  - 여행 공유 페이지 CRUD 구현
+  - nodemailer를 사용한 이메일, 비밀번호 찾기 기능 구현
+  - OAuth kakao Login
 
-
-<details>
-<summary>이유림</summary>  
-<br/> 
+### 이유림
 
 - <img src='https://img.shields.io/badge/-Back--End-9cf/'>
 - Deployment (배포)
@@ -59,11 +56,9 @@
   -  signOut   
   -  userInfo  :  회원정보조회 요청 시, 데이터베이스에 저장된 해당 유저의 정보를 보내줌
   -  userInfo  :  비밀번호 수정 요청 시, 데이터베이스에 저장된 해당 유저의 비밀번호를 수정  
-</details>  <br/> 
 
-<details>
-<summary>이상렬</summary>  
-<br/> 
+
+### 이상렬
 
 - <img src='https://img.shields.io/badge/-Back--End-9cf/'>
 - MongoDB (데이터베이스)
@@ -76,7 +71,7 @@
   - myPage  :  마이페이지에 필요한 정보들을 보내줌
   - like  :  마이페이지에서 유저가 '좋아요'를 눌렀던 장소들을 보내줌  
   - like  :  유저가 '좋아요'를 누른 장소들을 userData 테이블에 추가하며, place 테이블에 '좋아요' + 1
-</details>  <br/> 
+
 
 
 
